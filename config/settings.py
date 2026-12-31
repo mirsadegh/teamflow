@@ -40,7 +40,9 @@ INSTALLED_APPS = [
     
     'rest_framework',
     
-    'accounts',
+    # Local apps
+    'accounts.apps.AccountsConfig',
+    'projects.apps.ProjectsConfig',
 ]
 
 MIDDLEWARE = [
